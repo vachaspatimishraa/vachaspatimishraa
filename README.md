@@ -19,7 +19,7 @@ I build practical, polished products across mobile, web, and real-time systems �
 - 💼 **Jr. Flutter Developer** at **Vinay Enterprises** & **Software / Product Builder**
 - 📡 Currently building **[Voryn](https://github.com/vachaspatimishraa/Voryn)** — a privacy-first real-time audio/video communication & meeting suite
 - 🎓 **B.Tech in Computer Science & Engineering** (AKTU, June 2026) · Pursuing **MBA in IT & Marketing** (2nd Year, AKTU)
-- 🛠️ Focused on cross-platform Flutter architecture (`Riverpod`, `BLoC`), offline-first storage (`Isar`), cloud backends (`Supabase`, `Firebase`, `Django`), and real-time RTC (`LiveKit`, `WebRTC`)
+- 🛠️ Focused on cross-platform Flutter architecture (`Riverpod`, `BLoC`), offline-first storage (`Isar`), cloud backends (`Node.js`, `PostgreSQL`, `Supabase`, `Firebase`, `Django`), and real-time RTC (`LiveKit`, `WebRTC`)
 - 📍 Based in Uttar Pradesh, India
 
 ---
@@ -31,7 +31,7 @@ I build practical, polished products across mobile, web, and real-time systems �
 | **[Voryn](https://github.com/vachaspatimishraa/Voryn)** | Privacy-first 1-on-1 calling, screen sharing & meeting platform | Flutter, Supabase, LiveKit, WebRTC, Riverpod | `Active` · Lock-screen calls & PiP |
 | **[AetherCalc Pro](https://github.com/vachaspatimishraa/aether)** | Offline analytical suite with 8 math, graphing & matrix engines | Flutter, Dart, Custom Canvas | Zero-tracking · Play Store ready |
 | **[Vinay Enterprise CRM](https://github.com/vachaspatimishraa/enterprise_crm)** | Multi-platform enterprise leads, telephony & operations portal | Flutter (Web/Mobile/Desktop), BLoC, Dio | Role-based workflows · CSV/XLSX |
-| **[FinTrack](https://github.com/vachaspatimishraa/fintrack)** | Multi-wallet personal finance tracker with sync & reports | Flutter, Riverpod, Isar, Supabase | [Release v1.0.0](https://github.com/vachaspatimishraa/fintrack/releases/tag/FinTrack) · Biometric lock |
+| **[FinTrack](https://github.com/vachaspatimishraa/fintrack)** | Offline-first multi-wallet finance tracker with sync & reports (Elvyntra) | Flutter, Riverpod, Isar, Node.js, PostgreSQL | [Release v1.0.0](https://github.com/vachaspatimishraa/fintrack/releases/tag/FinTrack) · Biometric lock |
 | **[VitaFolio](https://github.com/vachaspatimishraa/vitafolio)** | Offline-first resume & CV builder with ATS-friendly templates | Flutter, Riverpod, GoRouter, Isar | Live preview · Vector PDF export |
 | **[Taskuvo](https://github.com/vachaspatimishraa/taskuvo)** | Priority-driven personal task manager & notification center | Flutter, Riverpod, Isar, Clean Architecture | Scheduled reminders · Analytics |
 | **[AR Interior Group](https://github.com/vachaspatimishraa/ar_interior_group)** | Editorial architecture & interior design studio showcase | Next.js 16, TypeScript, Tailwind CSS v4 | 2.5D concept reveal · Responsive |
@@ -45,7 +45,7 @@ I build practical, polished products across mobile, web, and real-time systems �
 | --- | --- |
 | **Mobile & Cross-Platform** | Flutter (Android, Web, Desktop), Dart, Material Design 3, Responsive UI |
 | **State & Architecture** | Riverpod, BLoC / Cubit, GoRouter, Clean Architecture, MVVM & Repository Pattern |
-| **Backend, Data & RTC** | Supabase, Firebase, Isar, SQLite, Python, Django, REST APIs (`Dio`), LiveKit, WebRTC |
+| **Backend, Data & RTC** | Node.js, Fastify, PostgreSQL, Supabase, Firebase, Isar, SQLite, Python, Django, REST APIs (`Dio`, `http`), LiveKit, WebRTC |
 | **Web & Tooling** | Next.js, TypeScript, Tailwind CSS, Git, GitHub, Docker, Android Studio, VS Code |
 
 ---
