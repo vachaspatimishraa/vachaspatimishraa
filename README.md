@@ -30,7 +30,7 @@ I build practical, polished products across mobile, web, and real-time systems �
 | Project | What It Does | Core Stack | Highlights |
 | --- | --- | --- | --- |
 | **[Voryn](https://github.com/vachaspatimishraa/Voryn)** | Privacy-first 1-on-1 calling, screen sharing & meeting platform | Flutter, Supabase, LiveKit, WebRTC, Riverpod | `Active` · Lock-screen calls & PiP |
-| **[AetherCalc Pro](https://github.com/vachaspatimishraa/aether)** | Offline analytical suite with 8 math, graphing & matrix engines | Flutter, Dart, Custom Canvas | Zero-tracking · Play Store ready |
+| **[AetherCalc](https://github.com/vachaspatimishraa/aether)** | Offline analytical suite with 8 math, graphing & matrix engines | Flutter, Dart, Custom Canvas | Zero-tracking · Play Store ready |
 | **[TVE Task Manager](https://github.com/vachaspatimishraa/tve-task-manager)** | Enterprise RBAC task, SMTP Email OTP, document & ringing-alert system | Flutter (All Platforms), Node.js, TypeScript, Express, SQLite, Docker | `Production Ready` · 1/7–4K responsive UI |
 | **[Vinay Enterprise CRM](https://github.com/vachaspatimishraa/enterprise_crm)** | Multi-platform enterprise leads, telephony & operations portal | Flutter (Web/Mobile/Desktop), BLoC, Dio | Role-based workflows · CSV/XLSX |
 | **[FinTrack](https://github.com/vachaspatimishraa/fintrack)** | Offline-first multi-wallet finance tracker with sync & reports (Elvyntra) | Flutter, Riverpod, Isar, Node.js, PostgreSQL | [Release v1.0.0](https://github.com/vachaspatimishraa/fintrack/releases/tag/FinTrack) · Biometric lock |
