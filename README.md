@@ -19,7 +19,7 @@ I engineer offline-first mobile apps, multi-platform desktop/web suites, and res
 
 - 💼 **Jr. Flutter Developer** at **Vinay Enterprises** & **Product Builder** behind **Elvyntra**
 - 💰 Recently shipped **[FinTrack](https://github.com/vachaspatimishraa/fintrack)** — an offline-first multi-wallet personal finance & analytics app with a custom Node.js + Fastify + PostgreSQL (Neon) sync & Brevo Email OTP backend, released across Android, Linux, macOS, and iOS/iPadOS
-- 🏫 Built **[Elvyntra EduCRM](https://github.com/vachaspatimishraa/Elvyntra-edu_crm)** & **[TVE Task Manager](https://github.com/vachaspatimishraa/tve-task-manager)** — production multi-platform CRM, task, RBAC, Email OTP & document operations systems
+- 🏫 Built **[Elvyntra EDU-CMS](https://github.com/vachaspatimishraa/Elvyntra-edu_cms)** & **[TVE Task Manager](https://github.com/vachaspatimishraa/tve-task-manager)** — multi-tenant School & College CMS + standalone Student App (`EDU-CSM`) with geofenced smart attendance, scoped RBAC, broadcasts, Email OTP & document ops
 - 📡 Exploring real-time RTC with **[Voryn](https://github.com/vachaspatimishraa/Voryn)** — a privacy-first calling, screen-sharing & meeting platform on Flutter, Supabase, LiveKit SFU & WebRTC
 - 🎓 **B.Tech in Computer Science & Engineering** (AKTU, 2026) · Pursuing **MBA in IT & Marketing** (2nd Year, AKTU)
 - 🛠️ Focused on Flutter (`Riverpod`, `BLoC`), offline-first engines (`Isar`, `SQLite WAL`), Node.js/TypeScript APIs (`Fastify`, `Express`), PostgreSQL/Supabase, Next.js, and CI/CD release automation
@@ -33,7 +33,7 @@ I engineer offline-first mobile apps, multi-platform desktop/web suites, and res
 | --- | --- | --- | --- |
 | **[FinTrack](https://github.com/vachaspatimishraa/fintrack)** | Offline-first multi-wallet finance, goals, analytics & reports suite (*Elvyntra*) | Flutter, Riverpod, Isar, Node.js, Fastify, PostgreSQL (Neon), Brevo | [Release v1.0.0+2005](https://github.com/vachaspatimishraa/fintrack/releases/tag/FinTrack) · 364+9 tests · Multi-OS CI |
 | **[TVE Task Manager](https://github.com/vachaspatimishraa/tve-task-manager)** | Enterprise RBAC task, SMTP Email OTP, document & ringing-alert operations suite | Flutter (Mobile, Web, Desktop), Node.js, TypeScript, Express, SQLite, Docker | Role-based workflows · 1/7–4K responsive UI |
-| **[Elvyntra EduCRM](https://github.com/vachaspatimishraa/Elvyntra-edu_crm)** | White-label multi-organization School & College CRM powered by *Elvyntra* | Flutter (Web, Android, Desktop), Node.js, TypeScript, SQLite (WAL) | Multi-tenant education CRM · Full-stack |
+| **[Elvyntra EDU-CMS](https://github.com/vachaspatimishraa/Elvyntra-edu_cms)** | White-label multi-org School & College CMS + standalone Student App (`EDU-CSM`) (*Elvyntra*) | Flutter (Web, Android, Desktop), Node.js, TypeScript, PostgreSQL, PGlite | Geofence & smart hours · Scoped RBAC · Broadcasts |
 | **[Vinay Enterprise CRM](https://github.com/vachaspatimishraa/enterprise_crm)** | Multi-platform enterprise leads, telephony & operations portal | Flutter (Web, Mobile, Desktop), BLoC, Dio | Role-based workflows · CSV/XLSX exports |
 | **[AetherCalc](https://github.com/vachaspatimishraa/aether)** | Offline analytical calculator with 8 math, graphing & matrix engines (*Elvyntra*) | Flutter, Dart, Custom Canvas | [Release v1.0.0](https://github.com/vachaspatimishraa/aether/releases/tag/v1.0.0) · Zero-tracking · Precision engine |
 | **[Voryn](https://github.com/vachaspatimishraa/Voryn)** | Privacy-first 1-on-1 calling, screen sharing & meeting platform | Flutter, Supabase, LiveKit SFU, WebRTC, Riverpod | Lock-screen calls & PiP · Real-time media |
@@ -59,7 +59,7 @@ I engineer offline-first mobile apps, multi-platform desktop/web suites, and res
 | --- | --- |
 | **Mobile & Desktop UI** | Flutter (Android, iOS/iPadOS, Linux, macOS, Windows, Web), Dart, Material Design 3, Adaptive Layouts |
 | **State & Architecture** | Riverpod, BLoC / Cubit, GoRouter, Clean Architecture, MVVM & Repository Pattern, Dart Isolates |
-| **Backend, Data & Realtime** | Node.js, Fastify, Express, TypeScript, PostgreSQL (Neon), SQLite (WAL), Supabase, Firebase, Isar, Python, Django, LiveKit, WebRTC |
+| **Backend, Data & Realtime** | Node.js, Fastify, Express, TypeScript, PostgreSQL (Neon), PGlite, SQLite (WAL), Supabase, Firebase, Isar, Python, Django, LiveKit, WebRTC |
 | **Web & DevOps** | Next.js 16, Tailwind CSS v4, Docker, Render, GitHub Actions CI/CD, Brevo API / SMTP, Git |
 
 ---
